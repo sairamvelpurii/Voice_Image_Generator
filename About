@@ -1,1 +1,11 @@
-This is a voice to image generator web application.
+Voice to Image Generator
+
+A browser app that lets you:
+- speak prompts with the Web Speech API (or type them manually),
+- control image width, height, and seed,
+- generate AI images from prompts using Pollinations,
+- download generated results.
+
+Run locally:
+python3 -m http.server 8000
+Open: http://localhost:8000
